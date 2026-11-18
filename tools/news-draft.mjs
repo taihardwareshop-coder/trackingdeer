@@ -12,7 +12,21 @@ import path from 'node:path';
 
 const arg = (n, d) => process.argv.find((a) => a.startsWith(`--${n}=`))?.slice(n.length + 3) ?? d;
 const SITE = path.resolve(arg('site', '.'));
-const BASE = 'http://10.221.246.70:8090';
+// ZeroTier (10.221.246.70) is the preferred path but it drops; the LAN address works.
+const BASES = ['http://10.221.246.70:8090', 'http://192.168.1.206:8090'];
+let BASE;
+for (const base of BASES) {
+  try {
+    const probe = await fetch(base + '/', { signal: AbortSignal.timeout(4000) });
+    if (probe.ok) {
+      BASE = base;
+      break;
+    }
+  } catch {
+    /* try the next address */
+  }
+}
+if (!BASE) throw new Error('SMARTCY unreachable on both 10.221.246.70 and 192.168.1.206');
 const TARGET = 'm-specialist.com/news';
 const CATEGORIES = {
   hacksaw: 'Hacksaw Blades',
