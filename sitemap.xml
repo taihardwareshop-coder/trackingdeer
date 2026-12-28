@@ -55,7 +55,7 @@
     <priority>0.6</priority>
   </url>
 <!-- NEWS:SITEMAP:START -->
-  <url><loc>https://www.m-specialist.com/news/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.m-specialist.com/news/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.m-specialist.com/news/hacksaw.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.m-specialist.com/news/air-saw.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.m-specialist.com/news/coping.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -64,6 +64,7 @@
   <url><loc>https://www.m-specialist.com/news/scroll-saw.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.m-specialist.com/news/handy-saw.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.m-specialist.com/news/general.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.m-specialist.com/news/2026-12-23-cutting-edge-data-digital-twin.html</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.m-specialist.com/news/2026-12-16-inspection-data-on-shop-floor.html</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.m-specialist.com/news/2026-12-09-automation-erodes-training.html</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.m-specialist.com/news/2026-12-02-robot-export-controls.html</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -81,6 +82,7 @@
   <url><loc>https://www.m-specialist.com/news/en/scroll-saw.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.m-specialist.com/news/en/handy-saw.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.m-specialist.com/news/en/general.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.m-specialist.com/news/en/2026-12-23-cutting-edge-data-digital-twin.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.m-specialist.com/news/en/2026-12-16-inspection-data-on-shop-floor.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.m-specialist.com/news/en/2026-12-09-automation-erodes-training.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.m-specialist.com/news/en/2026-12-02-robot-export-controls.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
